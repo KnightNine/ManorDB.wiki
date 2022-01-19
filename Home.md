@@ -154,7 +154,7 @@ The table references its row data from an external file that is defined via the 
 
 * **Convert Numeric Columns To Integer Columns and vice versa:** in the dropdown menu accessed by right clicking the column header, the option to convert the column type to Numeric exists for Integer Columns and the option to convert the column type to Integer exists for Numeric Columns.
 
-* **Append File:** under the "File" dropdown in the top menu bar, the "Append File" adds non-conflicting tables from a selected file to your currently loaded database.
+* **Append File:** under the "File" dropdown in the top menu bar, the "Append File" adds non-conflicting tables from a selected file to the currently loaded database.
 
 ## **Accessing The Database:**
 

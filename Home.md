@@ -57,7 +57,7 @@
       </tr>
       <tr>
          <td>Parent SubTable Foreign Key Reference</td>
-         <td>A value tied to the primary key in the row of subtables at and above the the column within the same dictionary branch.</td>
+         <td>A value tied to the primary key in the row of subtables at or above the the column within the same dictionary branch. cells of this column provide a dropdown menu of primary keys in the subtable referenced.</td>
          <td>string</td>
          <td>`null`</td>
       </tr>

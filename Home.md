@@ -50,26 +50,26 @@
          <td>`{}`</td>
       </tr>
       <tr>
-         <td>Foreign Key Refrence</td>
-         <td>A value tied to the primary key in the row of another main table. cells of this column provide a dropdown menu of primary keys in the refrenced table.</td>
+         <td>Foreign Key Reference</td>
+         <td>A value tied to the primary key in the row of another main table. cells of this column provide a dropdown menu of primary keys in the referenced table.</td>
          <td>string</td>
          <td>`null`</td>
       </tr>
       <tr>
-         <td>Parent SubTable Foreign Key Refrence</td>
+         <td>Parent SubTable Foreign Key Reference</td>
          <td>A value tied to the primary key in the row of subtables at and above the the column within the same dictionary branch.</td>
          <td>string</td>
          <td>`null`</td>
       </tr>
       <tr>
          <td>Auto Table Constructor Script</td>
-         <td>A script which defines a table's columns that is used by the "Auto Table Constructor Script Receiver" column type to construct a subtable structure.</td>
+         <td>A script which defines a table's columns that is used by the "Auto Table Constructor Script Receiver" column type to construct a subtable structure. <a href = "Auto-Table-Constructor-Scripts">additional info here</a></td>
          <td>string</td>
          <td>`null`</td>
       </tr>
       <tr>
          <td>Auto Table Constructor Script Receiver</td>
-         <td>A subtable structured from another table's "Auto Table Constructor Script" column cell data.</td>
+         <td>A subtable structured from another table's "Auto Table Constructor Script" column cell data. <a href = "Auto-Table-Constructor-Scripts">additional info here</a></td>
          <td>Dictionary&lt;int,&lt;string,dynamic>></td>
          <td>`{}`</td>
       </tr>
@@ -86,7 +86,7 @@
 
 
 ## **Column Management:**
-> right click the column header for options that alter columns, these options are listed here.
+> right click the column header for options that alter columns, these options are listed here. (this is not accessible to columns that are read-only indicated by a blue column header.)
 * **Shift Column Left:** Shifts the column to the left in the display order.
 * **Shift Column Right:** Shifts the column to the right in the display order.
 * **Rename Column:** Alter the name of the column.
@@ -94,7 +94,7 @@
 * **Adjacent Column Disabler Settings:** [info here](adjColDis)
 
 ## **Row Management:**
-> right click the row for options that affect rows, these options are listed here.
+> right click the row for options that affect rows, these options are listed here. (this is not accessible to rows that are read-only indicated by a blue row header.)
 * **Shift Row Up:** Shifts the row up in the table.
 * **Shift Row Down:** Shifts the row down in the table.
 * **Delete Row:** Deletes the row and its data.
@@ -106,16 +106,46 @@
 
 * **<a id="adjColDis">Adjacent Column Disabler:</a>** You can clarify columns that aren't meant to be filled out at the same time in the same row by restricting a column to disable itself when another column at the same row contains data. (this is accessible from the dropdown menu that appears when right clicking the column header)
 
+
 * **Subtable Single Row Restriction:** If your subtable column data functions more as a folder rather than a list, you can restrict the subtable column's data to a single row to indicate this. (it will appear as an additional option in the dropdown menu that appears when right clicking the subtable's column header.)
+
+> **Example:**
+Say you want each row to represent a single object in a character's default inventory but "items" and "equipment" are derived from distinct tables, So you'll be defining two distinct columns for these foreign key references but you only want one of these columns to be filled out per row and not both. Now you can enforce only one of these columns being filled, while two columns are tied together by their ColumnDisablers array, if either column in a row is filled with data the cell for the other unfilled column in that row will be disabled. This works for all column types.
+![disabler](https://user-images.githubusercontent.com/34152090/91384354-3326e180-e7e3-11ea-91c9-a4fda34dc5ca.gif)
+<table>
+   <thead>
+      <tr>
+         <th> <b>Column Type</b></th>
+         <th> <b>Condition for cell to Count as "Filled"</b> </th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td>Primary Key/Text/Auto Table Constructor Script/Numerical/Integer/Auto Table Constructor Script</td>
+         <td>The cell contains any data.</td>
+      </tr>
+      <tr>
+         <td>Foreign Key Reference/Parent Subtable Foreign Key Reference</td>
+         <td>The cell has a non-blank key selected.</td>
+      </tr>
+      <tr>
+         <td>Bool</td>
+         <td>The cell is ticked (true).</td>
+      </tr>
+      <tr>
+         <td>SubTable/Auto Table Constructor Script Receiver</td>
+         <td>The cell contains one or more rows.</td>
+      </tr>
+   </tbody>
+</table>
+
 
 
 ## **File Regex Reference Table:**
 A "File Regex Reference Table" can be built when creating a new table and selecting the "File Regex Reference Table" Table Type.
 The table references its row data from an external file that is defined via the "Regex Reference Table Constructor Editor". It is opened via the "Edit Regex Reference Table Constructor" button in the top menu bar while the table is selected and contains instructions on how to use it.
 
-
-
-
+![Constructor Table](https://user-images.githubusercontent.com/34152090/149901294-99e5fda0-29f8-40d1-8889-e9e9a177c2ea.gif)
 
 
 ## **Other Functionality:**
@@ -123,6 +153,7 @@ The table references its row data from an external file that is defined via the 
 * **Hide/Unhide Columns:** this feature can be used to hide/minimize columns and better see the columns you want to edit if you have a wide and shallow data model that stores many columns across one row. With this feature, there's no need for unnecessary categorization just so the data can be more easily viewed in the editor (this is only for the main table columns and not for subtables).
 
 
+* **Convert Numeric Columns To Integer Columns and vice versa:** in the dropdown menu accessed by right clicking the column header, the option to convert the column type to Numeric exists for Integer Columns and the option to convert the column type to Integer exists for Numeric Columns.
 
-* **
+
 

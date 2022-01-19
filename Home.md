@@ -1,4 +1,4 @@
-# -Manor DB Documentation- // UNDER CONSTRUCTION//
+# -Manor DB Documentation-
 ---
 
 ## **Column Types:**

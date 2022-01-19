@@ -104,12 +104,11 @@
 ## **Restrictors:**
 > Restrictors are features that can be used to minimize mistakes when writing to your database through restrictions imposed via the editor.
 
-* **<a name="adjColDis">Adjacent Column Disabler:</a>** You can clarify columns that aren't meant to be filled out at the same time in the same row by restricting a column to disable itself when another column at the same row contains data. (this is accessible from the dropdown menu that appears when right clicking the column header)
-
-
 * **Subtable Single Row Restriction:** If your subtable column data functions more as a folder rather than a list, you can restrict the subtable column's data to a single row to indicate this. (it will appear as an additional option in the dropdown menu that appears when right clicking the subtable's column header.)
 
-> **Example:**
+* **<a name="adjColDis">Adjacent Column Disabler:</a>** You can clarify columns that aren't meant to be filled out at the same time in the same row by restricting a column to disable itself when another column at the same row contains data. (this is accessible from the dropdown menu that appears when right clicking the column header)
+
+> **Adjacent Column Disabler Example:**
 Say you want each row to represent a single object in a character's default inventory but "items" and "equipment" are derived from distinct tables, So you'll be defining two distinct columns for these foreign key references but you only want one of these columns to be filled out per row and not both. Now you can enforce only one of these columns being filled, while two columns are tied together by their ColumnDisablers array, if either column in a row is filled with data the cell for the other unfilled column in that row will be disabled. This works for all column types.
 ![disabler](https://user-images.githubusercontent.com/34152090/91384354-3326e180-e7e3-11ea-91c9-a4fda34dc5ca.gif)
 <table>

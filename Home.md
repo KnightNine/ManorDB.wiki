@@ -104,7 +104,7 @@
 ## **Restrictors:**
 > Restrictors are features that can be used to minimize mistakes when writing to your database through restrictions imposed via the editor.
 
-* **<a id="adjColDis">Adjacent Column Disabler:</a>** You can clarify columns that aren't meant to be filled out at the same time in the same row by restricting a column to disable itself when another column at the same row contains data. (this is accessible from the dropdown menu that appears when right clicking the column header)
+* **<a name="adjColDis">Adjacent Column Disabler:</a>** You can clarify columns that aren't meant to be filled out at the same time in the same row by restricting a column to disable itself when another column at the same row contains data. (this is accessible from the dropdown menu that appears when right clicking the column header)
 
 
 * **Subtable Single Row Restriction:** If your subtable column data functions more as a folder rather than a list, you can restrict the subtable column's data to a single row to indicate this. (it will appear as an additional option in the dropdown menu that appears when right clicking the subtable's column header.)

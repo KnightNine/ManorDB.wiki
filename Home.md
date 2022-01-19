@@ -51,7 +51,7 @@
       </tr>
       <tr>
          <td>Foreign Key Reference</td>
-         <td>A value tied to the primary key in the row of another main table. cells of this column provide a dropdown menu of primary keys in the referenced table.</td>
+         <td>A value tied to the primary key in the row of another referenced main table (in the mdb file) that is defined upon column creation. cells of this column provide a dropdown menu of primary keys in the table referenced.</td>
          <td>string</td>
          <td>`null`</td>
       </tr>

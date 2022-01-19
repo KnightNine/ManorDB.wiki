@@ -156,4 +156,15 @@ The table references its row data from an external file that is defined via the 
 * **Convert Numeric Columns To Integer Columns and vice versa:** in the dropdown menu accessed by right clicking the column header, the option to convert the column type to Numeric exists for Integer Columns and the option to convert the column type to Integer exists for Numeric Columns.
 
 
+## **Accessing The Database:**
+
+All data regarding your row entries is stored within the MDB file's main table name `Database[*tableName*]["@RowEntries"][*index*]` and from there that row's column entries are accessed via `[*columnName*]` . If that data is a ```SubTable``` or ```Auto Table Constructor Script Receiver```, its row data is accessed in the same fashion through `[*index*]`.
+
+
+## **Misc Notes:**
+* The main tables are currently stored in alphabetical order and will reorder themselves upon reloading the database.
+
+* The data is unindented which i've found might affect other json deserialization methods, so you can use https://json-indent.com/ to indent the data for that or just to view the database.
+
+* while debugging ctrl+c and ctrl+v will throw an exception if done within the node of a subtable. run without debugging or build the project to resolve this.
 

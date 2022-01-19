@@ -77,16 +77,34 @@
 </table>
 
 
+## **Table Management:**
+> right click the table's tab for options that alter tables, these options are listed here.
+
+* **Bookmark Table:** this option allows you to add a colored line at the top of the tab's text to increase its visibility if you have a lot of tables to sift through.
+
+* **Rename Table:** Alter the name of the table. (This will also alter the Foreign Key Reference columns that are linking to the table to use the new name entered.)
+
+
 ## **Column Management:**
 > right click the column header for options that alter columns, these options are listed here.
-* 
+* **Shift Column Left:** Shifts the column to the left in the display order.
+* **Shift Column Right:** Shifts the column to the right in the display order.
+* **Rename Column:** Alter the name of the column.
+* **Delete Column:** Erases the column and all of its data.
+* **Adjacent Column Disabler Settings:** [info here](adjColDis)
 
-
+## **Row Management:**
+> right click the row for options that affect rows, these options are listed here.
+* **Shift Row Up:** Shifts the row up in the table.
+* **Shift Row Down:** Shifts the row down in the table.
+* **Delete Row:** Deletes the row and its data.
+* **Insert Row:** Creates a new row above at the selected row's index.
+* **Duplicate Row:** Duplicates the row and inserts it above at the selected row's index (this does not duplicate Primary Key Data).
 
 ## **Restrictors:**
 > Restrictors are features that can be used to minimize mistakes when writing to your database through restrictions imposed via the editor.
 
-* **Adjacent Column Disabler:** You can clarify columns that aren't meant to be filled out at the same time by restricting a column to disable itself when another column at the same row contains data.
+* **<a id="adjColDis">Adjacent Column Disabler:</a>** You can clarify columns that aren't meant to be filled out at the same time in the same row by restricting a column to disable itself when another column at the same row contains data. (this is accessible from the dropdown menu that appears when right clicking the column header)
 
 * **Subtable Single Row Restriction:** If your subtable column data functions more as a folder rather than a list, you can restrict the subtable column's data to a single row to indicate this. (it will appear as an additional option in the dropdown menu that appears when right clicking the subtable's column header.)
 
@@ -104,5 +122,7 @@ The table references its row data from an external file that is defined via the 
 
 * **Hide/Unhide Columns:** this feature can be used to hide/minimize columns and better see the columns you want to edit if you have a wide and shallow data model that stores many columns across one row. With this feature, there's no need for unnecessary categorization just so the data can be more easily viewed in the editor (this is only for the main table columns and not for subtables).
 
-* **Colored Bookmarks for Table Tabs:** by right-clicking a tab, you can select the "Bookmark" option which allows you to add a colored line at the top of the tab's text to increase its visibility if you have a lot of tables to sift through.
+
+
+* **
 

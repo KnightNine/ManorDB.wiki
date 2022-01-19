@@ -91,7 +91,7 @@
 * **Shift Column Right:** Shifts the column to the right in the display order.
 * **Rename Column:** Alter the name of the column.
 * **Delete Column:** Erases the column and all of its data.
-* **Adjacent Column Disabler Settings:** [info here](adjColDis)
+* **Adjacent Column Disabler Settings:** [info here](#adjColDis)
 
 ## **Row Management:**
 > right click the row for options that affect rows, these options are listed here. (this is not accessible to rows that are read-only indicated by a blue row header.)

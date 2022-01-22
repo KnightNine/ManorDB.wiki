@@ -171,6 +171,7 @@ Then upon opening the project's MDB.sln file (within the MDB folder) with visual
 2. select the build tab within the properties section.
 3. modify the directory you want the executable to be located (it is recommended to create a new folder for the built project's files).
 4. press the "build" option then select "build solution" from the dropdown.
+
 ![building](https://user-images.githubusercontent.com/34152090/150627655-96ec54a7-d223-4b18-8692-0ae4408dd002.PNG)
 
 And there you have it, the project should be located in the desired directory.

@@ -160,6 +160,21 @@ The table references its row data from an external file that is defined via the 
 
 All data regarding your row entries is stored within the MDB file's main table name `Database[*tableName*]["@RowEntries"][*index*]` and from there that row's column entries are accessed via `[*columnName*]` . If that data is a ```SubTable``` or ```Auto Table Constructor Script Receiver```, its row data is accessed in the same fashion through `[*index*]`.
 
+## **Installation:**
+For those unfamiliar with WinForms:
+
+You will need to download [Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=17) and through the installer, you'll need to select the `.Net desktop development` checkbox under the "Workloads" tab (if you have visual studio already, you can re-run the installer to modify the workloads of existing installations).
+![Net workload](https://user-images.githubusercontent.com/34152090/150627058-da2f181b-913b-4a3e-8d9a-665c35c1cfb6.PNG)
+
+Then upon opening the project's MDB.sln file (within the MDB folder) with visual studio follow these steps to create the executable file:
+1. right click the "Manor DB" project in the solution explorer and select "properties" from the dropdown.
+2. select the build tab within the properties section.
+3. modify the directory you want the executable to be located (it is recommended to create a new folder for the built project's files).
+4. press the "build" option then select "build solution" from the dropdown.
+![building](https://user-images.githubusercontent.com/34152090/150627655-96ec54a7-d223-4b18-8692-0ae4408dd002.PNG)
+
+And there you have it, the project should be located in the desired directory.
+
 
 ## **Misc Notes:**
 * The main tables are currently stored in alphabetical order and will reorder themselves upon reloading the database.

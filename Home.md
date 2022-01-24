@@ -166,6 +166,7 @@ For those unfamiliar with WinForms:
 You will need to download [Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=17) and through the installer, you'll need to select the `.Net desktop development` checkbox under the "Workloads" tab (if you have visual studio already, you can re-run the installer to modify the workloads of existing installations).
 ![Net workload](https://user-images.githubusercontent.com/34152090/150627058-da2f181b-913b-4a3e-8d9a-665c35c1cfb6.PNG)
 
+Download the master branch here: https://github.com/KnightNine/ManorDB/archive/refs/heads/master.zip
 Then upon opening the project's MDB.sln file (within the MDB folder) with visual studio, follow these steps to create the executable file:
 1. right click the "Manor DB" project in the solution explorer and select "properties" from the dropdown.
 2. select the build tab within the properties section.

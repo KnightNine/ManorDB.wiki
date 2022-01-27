@@ -24,7 +24,7 @@ this is how to define each type of column, the column name must be between ```<>
                 - Note4: spacing outside of quotes is trimmed.
                 - Note5: you cannot reference a subtable column within a constructed table (this is mostly irrelevant though as there are is no primary key support within TableConstructorScript).
                 
-                This "outward directory" is designed to consider that, if any columnnames in the directory are changed, it won't affect the directory within the script unless it's the name of an adjacent subtable columnname that is being referenced.
+                This "outward directory" structure is designed to consider that, if any columnnames in the directory are changed, it won't affect the directory within the script unless it's the name of an adjacent subtable columnname that is being referenced.
 ```
                 
 * **Auto Table Constructor Script Receiver:** ```<column_name>:A:<linked_fKey_column_name>``` (`linked_fKey_column_name` must be an adjacent column at the same table level.)

@@ -27,7 +27,7 @@ this is how to define each type of column, the column name must be between ```<>
                 This "outward directory" structure is designed to consider that, if any columnnames in the directory are changed, it won't affect the directory within the script unless it's the name of an adjacent subtable columnname that is being referenced.
 ```
                 
-* **Auto Table Constructor Script Receiver:** ```<column_name>:A:<linked_fKey_column_name>``` (`linked_fKey_column_name` must be an adjacent column at the same table level.)
+* **Auto Table Constructor Script Receiver:** ```<column_name>:A:<linked_fKey_column_name><linked_fKey_column_name2>...``` (`linked_fKey_column_name`s must be an adjacent column at the same table level.)
 ---
 
 * To add a single row restriction to a constructed table or sub-table, add a hashtag "#" at the beginning of the script (there cannot be spaces before this hashtag) (this works within constructed subtables by adding the hashtag right after the first curly brace)
@@ -47,12 +47,12 @@ this is how to define each type of column, the column name must be between ```<>
 
 1. The "Auto Table Constructor Script Column" must be within the main table and a "Primary Key Column" must exist within the same table. Only one Auto Table Constructor Script Column can exist per table.
 
-2. The "Auto Table Constructor Script Receiver Column" must link to a "Foreign Key Reference Column" that exists within the same table. Cells of the "Auto Table Constructor Script Receiver Column" will use the primary key value within linked "Foreign Key Reference Column" cell at the same row to reference the script column data that exists at the same row as the Primary Key being referenced.
+2. The "Auto Table Constructor Script Receiver Column" must link to one or more "Foreign Key Reference Columns" that exist within the same table level. Cells of the "Auto Table Constructor Script Receiver Column" will use the primary key value within the linked "Foreign Key Reference Column" cell at the same row to reference the table constructor script column data that exists at the same row as the Primary Key being referenced by the linked column. And this can be done with multiple linked FKey columns at once (the fetched table constructor scripts are merged together if multiple linked columns are filled).
 
 So...  "Auto Table Constructor Script Receiver Column" > "Linked Foreign Key Reference Column" > "Table Being Referenced By Foreign Key Reference Column" > "Row Being Referenced by Primary Key Selected Within Linked Foreign Key Reference Column" > "Auto Table Constructor Script Column Data At Said Row"
 
 
-Here's an example of the setup in action:
+Here's an example of the setup in action (this is before support for multiple linked FKey columns so some parts may be outdated):
 
 ![Script and Receiver](https://user-images.githubusercontent.com/34152090/149909825-8119356e-492c-48aa-871c-c4f99b811776.gif)
 

@@ -184,5 +184,5 @@ And there you have it, the project should be located in the desired directory.
 
 * The data is unindented which i've found might affect other json deserialization methods, so you can use https://json-indent.com/ to indent the data for that or just to view the database.
 
-* while debugging ctrl+c and ctrl+v will throw an exception if done within the node of a subtable. run without debugging or build the project to resolve this.
+* while debugging ctrl+c and ctrl+v will throw an exception if done within a cell of a subtable. run without debugging or build the project to resolve this.
 

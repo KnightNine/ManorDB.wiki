@@ -52,7 +52,7 @@ this is how to define each type of column, the column name must be between ```<>
 So...  "Auto Table Constructor Script Receiver Column" > "Linked Foreign Key Reference Column" > "Table Being Referenced By Foreign Key Reference Column" > "Row Being Referenced by Primary Key Selected Within Linked Foreign Key Reference Column" > "Auto Table Constructor Script Column Data At Said Row"
 
 
-Here's an example of the setup in action (this is before support for multiple linked FKey columns so some parts may be outdated):
+Here's an example of the setup in action (this is before support for multiple linked FKey columns so some parts of this example are outdated):
 
 ![Script and Receiver](https://user-images.githubusercontent.com/34152090/149909825-8119356e-492c-48aa-871c-c4f99b811776.gif)
 

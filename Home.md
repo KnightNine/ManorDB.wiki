@@ -142,7 +142,7 @@ Say you want each row to represent a single object in a character's default inve
 
 ## **File Regex Reference Table:**
 A "File Regex Reference Table" can be built when creating a new table and selecting the "File Regex Reference Table" Table Type.
-The table references its row data from an external file that is defined via the "Regex Reference Table Constructor Editor". It is opened via the "Edit Regex Reference Table Constructor" button in the top menu bar while the table is selected and contains instructions on how to use it.
+The table references its row data from an external file that is defined via the "Regex Reference Table Constructor Editor". It is opened via the "Edit Regex Reference Table Constructor" button in the top menu bar while the table is selected and contains instructions on how to use it. These tables will automatically update to changes in the file(s) they reference upon opening the `.mdb` file they are contained in.
 
 ![Constructor Table](https://user-images.githubusercontent.com/34152090/149901294-99e5fda0-29f8-40d1-8889-e9e9a177c2ea.gif)
 

@@ -178,6 +178,8 @@ Then upon opening the project's MDB.sln file (within the MDB folder) with visual
 
 And there you have it, the project should be located in the desired directory.
 
+#### Note:
+ You can open a file with the MDB executable and the file will load upon startup. (You should set MDB as the default application to open .mdb files with)
 
 ## **Misc Notes:**
 * The main tables are currently stored in alphabetical order and will reorder themselves upon reloading the database.

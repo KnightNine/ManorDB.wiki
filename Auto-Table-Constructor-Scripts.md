@@ -69,7 +69,7 @@ Script Prefabs can be used to insert a pre-defined script into a Auto Table Cons
 
 > Example: if `x` is the prefab key, `(x)` is how it would be inserted into your script, if `x` represents the script of a column as it's value (i.e. `x` = `<col2>:T`) then it could be inserted into a script like so: `<col1>:T, (X), <col3>:T`.
 
-These Prefabs are defined upon selecting "Edit Script Prefabs" under "Script Settings" top menu bar item.
+The prefab editor is opened by selecting "Edit Script Prefabs"  under "Script Settings" top menu bar item.
 
 (Prefab data is stored under "C:\Users\USERNAME\AppData\Local\MDB......")
 

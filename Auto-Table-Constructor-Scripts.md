@@ -32,6 +32,12 @@ this is how to define each type of column, the column name must be between ```<>
 
 * To add a single row restriction to a constructed table or sub-table, add a hashtag "#" at the beginning of the script (there cannot be spaces before this hashtag) (this works within constructed subtables by adding the hashtag right after the first curly brace)
 
+* To define pairs of columns that disable eachother, you would define an array like so : `[[<colName1>,<colName2>,<colname4>][<colname1>,<colname3>]]`
+  The columns that are joined within a nested array will disable the other columns in the same array upon one being filled.      
+        
+        - This array should be placed at the beginning of the script (after the single row restriction hashtag `#` if there is one).
+        - Nested arrays must also contain 2 or more column names or else they are not valid.
+
 * Any spaces before or after the column names and type shorthand are trimmed so there's no need to worry about spacing,
           so ```  <Bool Column>  : B  , ...``` will correct to ```<Bool Column>:B,...```
 

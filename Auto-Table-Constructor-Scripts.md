@@ -77,8 +77,8 @@ These Prefabs are defined upon selecting "Edit Script Prefabs" under "Script Set
 
 Duplicate `Auto Table Constructor Script` and `Auto Table Constructor Script Receiver` column pairs can be defined in "Set Script Column Type Duplicates" under the "Script Settings" top menu bar item. These column type duplicates are indexed starting at `1`. **Receiver columns only speak to script columns of the same duplicate index**; this way you can have multiple parallel scripts retrieved from a single FKey column by linking multiple receiver columns of different duplicate indexes to that column.
 
-    - the "Regex Reference Table Constructor Editor" prompt now allows you to add multiple `Auto Table Constructor Script` columns, with each column after the first being an indexed duplicate column type.
+    * the "Regex Reference Table Constructor Editor" prompt now allows you to add multiple `Auto Table Constructor Script` columns, with each column after the first being an indexed duplicate column type.
 
-    - Auto Table Constructor Script can also construct duplicate `Auto Table Constructor Script Receiver` column types by just adding the index after the column type shorthand (e.g: "A1","A2","A3",... up to the Script Column Type Duplicates value defined in the Script Settings)  
+    * Auto Table Constructor Script can also construct duplicate `Auto Table Constructor Script Receiver` column types by just adding the index after the column type shorthand (e.g: "A1","A2","A3",... up to the Script Column Type Duplicates value defined in the Script Settings)  
 
 

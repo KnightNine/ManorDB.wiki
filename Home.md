@@ -184,6 +184,6 @@ And there you have it, the project should be located in the desired directory.
 ## **Misc Notes:**
 * The main tables are currently stored in alphabetical order and will reorder themselves upon reloading the database.
 
-* The data is unindented which i've found might affect other json deserialization methods, so you can use https://json-indent.com/ to indent the data for that or just to view the database.
+* The data is unindented which I've found might affect other json deserialization methods, so you can use https://json-indent.com/ to indent the data for that or just to view the database.
 
-
+* the word "Reference" is misspelled as "Refrence" across the code and I never bothered to fix it yet. There are likely other misspellings I'm yet to be aware of.

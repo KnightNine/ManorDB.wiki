@@ -71,7 +71,8 @@ Script Prefabs can be used to insert a pre-defined script into a Auto Table Cons
 
 The prefab editor is opened by selecting "Edit Script Prefabs"  under "Script Settings" top menu bar item.
 
-(Prefab data is stored under "C:\Users\USERNAME\AppData\Local\MDB......")
+Prefab data is stored under "C:\Users\USERNAME\AppData\Local\MDB......" but is also within the .mdb files themselves (the .mdb file data takes priority over the config data in cases where there are two prefab keys of the same name)
+
 
 ## **Script Column Type Duplicates:**
 

@@ -35,7 +35,7 @@ this is how to define each type of column, the column name must be between ```<>
 * To define pairs of columns that disable eachother, you would define an array like so : `[[<colName1>,<colName2>,<colname4>][<colname1>,<colname3>]]`
   The columns that are joined within a nested array will disable the other columns in the same array upon one being filled.
     * This array should be placed at the beginning of the script (after the single row restriction hashtag `#` if there is one).
-    * Nested arrays must also contain 2 or more column names or else they are not valid.
+    * Nested arrays in this array must also contain 2 or more column names or else they are not valid.
 
 * Any spaces before or after the column names and type shorthand are trimmed so there's no need to worry about spacing,
           so ```  <Bool Column>  : B  , ...``` will correct to ```<Bool Column>:B,...```
